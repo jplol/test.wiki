@@ -4,4 +4,6 @@ Welcome to the test wiki!
 
 [QSM](http://www.mediafire.com/file/72r0ipvkkx561cu/QuickShortcutMaker_2.4.0_apk-dl.com.apk/file)
 
+[gog](http://www.google.com)
+
 
